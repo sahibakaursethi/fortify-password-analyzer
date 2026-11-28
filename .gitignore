@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+data/
+models/
+vault_data/
+*.vault
+*.tmp
+.env
+
+.vscode/
+.DS_Store
