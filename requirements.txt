@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+huggingface_hub
+datasets
+zxcvbn
+joblib
+matplotlib
+argon2-cffi
+cryptography
